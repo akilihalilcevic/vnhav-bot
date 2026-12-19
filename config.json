@@ -1,0 +1,78 @@
+{
+  "guildId": "1552690523251155045",
+  "welcomeChannelId": "1579110016894500874",
+  "leaveChannelId": "1579110078626144376",
+  "colors": {
+    "welcome": "#57F287",
+    "leave": "#ED4245",
+    "review_high": "#57F287",
+    "review_mid": "#FEE75C",
+    "review_low": "#ED4245"
+  },
+  "emojis": {
+    "welcome": "👋",
+    "age": "📅",
+    "invited": "📨",
+    "total": "📊",
+    "leave": "🚪"
+  },
+  "stars": {
+    "full": "⭐",
+    "half": "⯨",
+    "empty": "☆"
+  },
+  "proof": {
+    "channelId": "1579109330056249374",
+    "ownerId": "1479578760616480899",
+    "title": "Are We a Legit?",
+    "authorName": "VNHAX — PROOF",
+    "imageUrl": "",
+    "color": "#57F287",
+    "buttonLabel": "REVIEW",
+    "modalTitle": "ADD REVIEW",
+    "cooldownHours": 3
+  },
+  "winner": {
+    "channelId": "1579109030193004584",
+    "ownerId": "1479578760616480899",
+    "title": "WINNER WINNER PROOFS",
+    "authorName": "VNHAX — PROOFS",
+    "description": "**Click SHOW ME VNHAX PROOF below to temporarily unlock the proof channels for 60 seconds.**",
+    "buttonLabel": "SHOW ME VNHAX PROOF",
+    "buttonEmoji": "🔓",
+    "unlockSeconds": 60,
+    "channelIds": [
+      "1579133265980293241"
+    ],
+    "unlockedCanSend": false,
+    "color": "#57F287"
+  },
+  "tickets": {
+    "channelId": "1579108741373231277",
+    "categoryId": "1579108671789604914",
+    "ownerId": "1479578760616480899",
+    "supportRoleIds": [
+      "1552711469173317702",
+      "1552705331442745354",
+      "1578747984995156039",
+      "1552705981778235434",
+      "1552706111201611897"
+    ],
+    "color": "#57F287",
+    "title": "・ VNHAX Cheats Ticket System",
+    "description": "Dominate the competition with VNHAX, engineered for peak performance, total control and safety. Buy now through our secure platform and unlock elite features instantly.\n\n──────────────\n\n・English: Rules :-\n・Tickets = purchases or inquiries only.\n・Off-topic = instant ban.\n・Be respectful or get removed.\n\n──────────────\n\n・العربية: القواعد :-\n・التذاكر = للمشتريات أو الاستفسارات فقط.\n・الخروج عن الموضوع = حظر فوري.\n・كن محترمًا وإلا سيتم طردك.",
+    "footer": "DEVELOPER: ! # INCLUDE </>"
+  },
+  "logs": {
+    "messageChannelId": "1579137992944259113",
+    "ticketChannelId": "1579138038687203398",
+    "winnerChannelId": "1579138219612709026",
+    "proofChannelId": "1579138302554935426",
+    "watchChannels": [
+      "1579122427768864828",
+      "1579122568768782417",
+      "1579122640709361795"
+    ]
+  },
+  "brandFooter": "You are Best With VNHAX, Enjoy in Community."
+}

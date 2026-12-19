@@ -1,0 +1,33 @@
+# Render Blueprint — bot + verify site in one web service
+# Deploy: Render Dashboard -> New -> Blueprint -> pick this repo
+services:
+  - type: web
+    name: vnhav-verify
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: DISCORD_CLIENT_SECRET
+        sync: false
+      - key: TOKEN_SECRET
+        sync: false
+      # change these two if Render gives you a different URL (or when you connect your own domain)
+      - key: PUBLIC_URL
+        value: https://vnhav-verify.onrender.com
+      - key: VERIFY_URL
+        value: https://vnhav-verify.onrender.com
+    # Persistent SQLite storage (data/verify.db) needs a paid instance (Starter) — free plan has no disks.
+    # On Starter: change plan to starter, uncomment the disk below, and add the disk in dashboard if needed.
+    # disk:
+    #   name: verify-data
+    #   mountPath: /opt/render/project/src/data
+    #   sizeGB: 1
