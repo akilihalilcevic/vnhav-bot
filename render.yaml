@@ -10,8 +10,9 @@ services:
     startCommand: npm start
     healthCheckPath: /
     envVars:
+      # node:sqlite (data/verify.db) is unflagged only from Node 22.13.0
       - key: NODE_VERSION
-        value: 22.11.0
+        value: 22.13.0
       - key: DISCORD_TOKEN
         sync: false
       - key: DISCORD_CLIENT_ID
